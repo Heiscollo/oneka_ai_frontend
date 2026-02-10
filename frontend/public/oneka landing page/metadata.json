@@ -1,0 +1,8 @@
+{
+  "name": "Oneka AI Landing Page",
+  "description": "A high-end, Apple/Google-inspired landing page for Oneka AI, a geospatial audit platform designed to detect Ghost Projects using satellite intelligence and Multi-Agent AI systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
